@@ -1,7 +1,32 @@
 {
- "generated": "2026-11-30T05:48:00.878340+00:00",
- "new": [],
+ "generated": "2026-12-07T05:50:24.245947+00:00",
+ "new": [
+  "nips2026|meta-agents-workshop.github.io",
+  "nips2026|robowm-ws.github.io"
+ ],
  "challenges": [
+  {
+   "conf": "NeurIPS",
+   "conf_key": "nips",
+   "year": 2026,
+   "title": "Managing Agents that Manage Agents: Workshop on Responsible Use of Meta-Agents that Build, Optimize, and Supervise Other Agents",
+   "url": "https://meta-agents-workshop.github.io/",
+   "detail_url": "https://neurips.cc/virtual/2026/workshop/137510",
+   "keywords": [
+    "embodied",
+    "manipulation"
+   ],
+   "platforms": [],
+   "snippet": "…ement Learning RLVR from Within: Learning to Ask to Elicit Intrinsic Rewards for Test-Time Reasoning (also an oral) Routing Messages by What Teammates Know for Embodied Multi-Agent Cooperation SAEScientist-Bench: Can AI Agents Conduct Autonomous SAE Interpretability Research? Search Pathology Diagnosis for Automated Discovery…",
+   "source": "crawl",
+   "start": "",
+   "end": "2026-09-05",
+   "date_source": "site",
+   "end_strong": false,
+   "conf_start": "2026-12-08",
+   "status": "기간 미확인",
+   "id": "nips2026|meta-agents-workshop.github.io"
+  },
   {
    "conf": "NeurIPS",
    "conf_key": "nips",
@@ -29,16 +54,40 @@
    "conf": "NeurIPS",
    "conf_key": "nips",
    "year": 2026,
+   "title": "Robot Learning with World Models: Capabilities, Frontiers, and Challenges",
+   "url": "https://robowm-ws.github.io/",
+   "detail_url": "https://neurips.cc/virtual/2026/workshop/137517",
+   "keywords": [
+    "vision-language-action",
+    "embodied",
+    "manipulation"
+   ],
+   "platforms": [],
+   "snippet": "…s to make that faster layer quick without making it less capable: world action models that learn from video in training and skip video generation at execution; vision-language-action models that reason only when needed; and streaming action tokenizers that execute as they are generated. I will close with a request for evaluation: report suc…",
+   "source": "crawl",
+   "start": "",
+   "end": "",
+   "date_source": "",
+   "end_strong": false,
+   "conf_start": "2026-12-08",
+   "status": "기간 미확인",
+   "id": "nips2026|robowm-ws.github.io"
+  },
+  {
+   "conf": "NeurIPS",
+   "conf_key": "nips",
+   "year": 2026,
    "title": "World Models in Physical AI",
    "url": "https://www.worldmodels-physicalai.com/",
    "detail_url": "https://neurips.cc/virtual/2026/workshop/137511",
    "keywords": [
-    "embodied"
+    "embodied",
+    "manipulation"
    ],
    "platforms": [
     "https://huggingface.co/spaces/nvidia/AV-Causal-Scenario-Retrieval-Challenge",
-    "https://huggingface.co/spaces/KIT-MRT/KITScenes-LongTail-Challenge",
-    "https://huggingface.co/spaces/nvidia/AlpasimE2EClosedLoopChallenge2026"
+    "https://huggingface.co/spaces/nvidia/AlpasimE2EClosedLoopChallenge2026",
+    "https://huggingface.co/spaces/KIT-MRT/KITScenes-LongTail-Challenge"
    ],
    "snippet": "…ose World Models for Physical AI, a one-day NeurIPS 2026 workshop on learned models of physical-world dynamics and their use as the computational substrate for embodied, real-world AI systems. World models have rapidly moved from a research curiosity to a central organizing idea for robotics, autonomous driving, and embodied a…",
    "source": "crawl",
@@ -316,24 +365,6 @@
   }
  ],
  "upcoming_deadlines": [
-  {
-   "conf": "AAAI",
-   "year": 2027,
-   "kind": "decision_deadline",
-   "utc": "2026-12-01T11:59:59+00:00",
-   "raw": "2026-11-30 23:59:59",
-   "tz": "UTC-12",
-   "link": "https://aaai.org/conference/aaai/aaai-27/"
-  },
-  {
-   "conf": "RSS",
-   "year": 2027,
-   "kind": "deadline",
-   "utc": "2026-12-05T11:59:59+00:00",
-   "raw": "2026-12-04 23:59:59",
-   "tz": "AoE",
-   "link": "https://roboticsconference.org/"
-  },
   {
    "conf": "ICLR",
    "year": 2027,
